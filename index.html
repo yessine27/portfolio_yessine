@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yessine Trigui - Portfolio</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#accueil">Yessine Trigui</a>
+
+                
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false"
+                    aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <div class="navbar-nav ms-auto">
+                        <a class="nav-link" href="#accueil">Accueil</a>
+                        <a class="nav-link" href="#formation">Formation</a>
+                        <a class="nav-link" href="#experience">Expériences</a>
+                        <a class="nav-link" href="#projets">Projets</a>
+                        <a class="nav-link" href="#competences">Compétences</a>
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+   
+    <section id="accueil">
+        <div class="conteneur presentation">
+            <div class="photo">
+                <img src="images/photo.jpg" alt="Portrait de Yessine Trigui">
+            </div>
+            <p class="introduction">Bonjour, je suis</p>
+            <h1>Yessine Trigui</h1>
+            <h2>Étudiant en cycle d’ingénieur<br>Développeur Full Stack</h2>
+            <p>Diplômé d’une licence en génie logiciel et systèmes d’information,
+                je poursuis actuellement mes études en cycle d’ingénieur.
+                Passionné par le développement web et mobile, j’aime créer
+                des solutions informatiques utiles et travailler en équipe.</p>
+            <p>Je suis également responsable commercial chez BlueBox Labs,
+                une entreprise spécialisée dans les systèmes d’irrigation à distance.</p>
+            <p class="actions">
+                <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+                <button class="btn btn-outline-primary" type="button"
+                    data-bs-toggle="modal" data-bs-target="#contactModal">
+                    Me contacter
+                </button>
+            </p>
+        </div>
+    </section>
+
+    <div class="conteneur">
+
+        <section class="bloc" id="formation">
+            <h2>Formation</h2>
+            <article class="element">
+                <p class="periode">Depuis 2026</p>
+                <h3>Cycle d’ingénieur</h3>
+                <p>Institut International de Technologie (IIT) — Sfax</p>
+            </article>
+            <article class="element">
+                <p class="periode">2023 – 2026</p>
+                <h3>Licence en génie logiciel et systèmes d’information</h3>
+                <p>Institut International de Technologie (IIT) — Sfax</p>
+                <p>Diplôme obtenu.</p>
+            </article>
+        </section>
+
+        <section class="bloc" id="experience">
+            <h2>Expériences professionnelles</h2>
+            <article class="element">
+                <p class="periode">Poste actuel</p>
+                <h3>Responsable commercial — BlueBox Labs</h3>
+                <p>Après mon stage de fin d’études, j’ai intégré l’entreprise
+                    en tant que responsable commercial.</p>
+            </article>
+            <article class="element">
+                <p class="periode">Stage PFE — 4 mois</p>
+                <h3>Développement Full Stack — BlueBox Labs</h3>
+                <p>BlueBox Labs développe des solutions permettant de gérer
+                    les systèmes d’irrigation à distance.</p>
+                <ul>
+                    <li>Développement d’un tableau de bord administratif
+                        destiné à l’entreprise.</li>
+                    <li>Développement d’une application client permettant
+                        de gérer et de piloter les contrôleurs d’irrigation.</li>
+                    <li>Participation au développement front-end et back-end
+                        du système.</li>
+                </ul>
+                <p class="technologies">Flutter · React · Spring Boot · REST API</p>
+            </article>
+            <article class="element">
+                <p class="periode">Stage professionnel</p>
+                <h3>Développeur Back-end — Tritux Groupe</h3>
+                <p>Développement d’une application de gestion des employés
+                    avec Spring Boot. Approfondissement de mes connaissances
+                    en Java, Hibernate, microservices et Postman.</p>
+                <p class="technologies">Java · Spring Boot · Hibernate · Postman</p>
+            </article>
+        </section>
+
+        
+        <section class="bloc" id="projets">
+            <h2>Mes projets</h2>
+            <article class="projet">
+                <p class="categorie">BlueBox Labs</p>
+                <h3>Dashboard administratif</h3>
+                <button class="btn btn-outline-primary btn-sm" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#projet1"
+                    aria-controls="projet1" aria-expanded="false">
+                    Voir / masquer les détails
+                </button>
+
+                <div class="collapse" id="projet1">
+                    <p class="mt-3">Interface web d’administration pour la gestion des contrôleurs d’irrigation de l’entreprise.</p>
+                    <p class="technologies">React · Spring Boot · REST API</p>
+                </div>
+            </article>
+            <article class="projet">
+                <p class="categorie">BlueBox Labs</p>
+                <h3>Application mobile d’irrigation</h3>
+                <button class="btn btn-outline-primary btn-sm" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#projet2"
+                    aria-controls="projet2" aria-expanded="false">
+                    Voir / masquer les détails
+                </button>
+
+                <div class="collapse" id="projet2">
+                    <p class="mt-3">Application destinée aux clients pour gérer et piloter à distance leurs contrôleurs d’irrigation.</p>
+                    <p class="technologies">Flutter · REST API</p>
+                </div>
+            </article>
+            <article class="projet">
+                <p class="categorie">Projet académique</p>
+                <h3>Site web de restaurant</h3>
+                <button class="btn btn-outline-primary btn-sm" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#projet3"
+                    aria-controls="projet3" aria-expanded="false">
+                    Voir / masquer les détails
+                </button>
+
+                <div class="collapse" id="projet3">
+                    <p class="mt-3">Site responsive avec page d’accueil, consultation du menu, commandes et gestion du panier.</p>
+                    <p class="technologies">HTML · CSS</p>
+                </div>
+            </article>
+            <article class="projet">
+                <p class="categorie">Projet académique</p>
+                <h3>Gestion des formations</h3>
+                <button class="btn btn-outline-primary btn-sm" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#projet4"
+                    aria-controls="projet4" aria-expanded="false">
+                    Voir / masquer les détails
+                </button>
+
+                <div class="collapse" id="projet4">
+                    <p class="mt-3">Application web pour gérer les étudiants, les enseignants, les formations et les inscriptions.</p>
+                    <p class="technologies">.NET · HTML · CSS · SQL</p>
+                </div>
+            </article>
+            <article class="projet">
+                <p class="categorie">Tritux Groupe</p>
+                <h3>Application de gestion des employés</h3>
+                <button class="btn btn-outline-primary btn-sm" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#projet5"
+                    aria-controls="projet5" aria-expanded="false">
+                    Voir / masquer les détails
+                </button>
+
+                <div class="collapse" id="projet5">
+                    <p class="mt-3">Application back-end réalisée durant mon stage professionnel pour la gestion des employés d’une société informatique.</p>
+                    <p class="technologies">Java · Spring Boot</p>
+                </div>
+            </article>
+        </section>
+
+        
+        <section class="bloc" id="competences">
+            <h2>Compétences</h2>
+            <div class="colonnes">
+                <article class="competence">
+                    <h3>Développement front-end</h3>
+                    <ul>
+                        <li>HTML5 et CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>Flutter</li>
+                    </ul>
+                </article>
+                <article class="competence">
+                    <h3>Développement back-end</h3>
+                    <ul>
+                        <li>Java et Spring Boot</li>
+                        <li>C# et .NET</li>
+                        <li>Python et PHP</li>
+                        <li>Hibernate, SQL et REST API</li>
+                    </ul>
+                </article>
+            </div>
+            <div class="colonnes">
+                <article class="competence">
+                    <h3>Outils et méthodes</h3>
+                    <ul>
+                        <li>Postman</li>
+                        <li>Microservices</li>
+                        <li>Travail en équipe</li>
+                    </ul>
+                </article>
+                <article class="competence">
+                    <h3>Langues</h3>
+                    <ul>
+                        <li>Arabe</li>
+                        <li>Français</li>
+                        <li>Anglais</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        
+        <section class="bloc" id="association">
+            <h2>Expérience associative</h2>
+            <article class="element">
+                <h3>Responsable des ressources humaines — IEEE IIT Student Branch</h3>
+                <p>Coordination des membres, gestion d’équipe et organisation
+                    d’activités associatives. Cette expérience a renforcé
+                    mon sens des responsabilités et du travail collaboratif.</p>
+            </article>
+        </section>
+
+        
+        <section class="bloc" id="contact">
+            <h2>Contact</h2>
+            <p>Vous souhaitez échanger à propos d’un projet ou d’une opportunité ?
+                N’hésitez pas à me contacter.</p>
+            <p><strong>Email :</strong>
+                <a href="mailto:yessinetriguii27@gmail.com">yessinetriguii27@gmail.com</a>
+            </p>
+            <p><strong>Téléphone :</strong> +216 54 544 221</p>
+            <p><strong>Localisation :</strong> Sfax, Tunisie</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Yessine Trigui — Portfolio personnel</p>
+        <p><a href="#accueil">Retour en haut</a></p>
+    </footer>
+
+    
+    <div class="modal fade" id="contactModal" tabindex="-1"
+        aria-labelledby="titreContact" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="titreContact">Me contacter</h2>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fermer"></button>
+                </div>
+                <div class="modal-body">
+                    <h3>Yessine Trigui</h3>
+                    <p><strong>Téléphone :</strong> +216 54 544 221</p>
+                    <p><strong>Email :</strong>
+                        <a href="mailto:yessinetriguii27@gmail.com">yessinetriguii27@gmail.com</a>
+                    </p>
+                    <p>Sfax, Tunisie</p>
+                </div>
+                <div class="modal-footer">
+                    <a class="btn btn-primary" href="mailto:yessinetriguii27@gmail.com">
+                        Envoyer un email
+                    </a>
+                    <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">
+                        Fermer
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+</html>

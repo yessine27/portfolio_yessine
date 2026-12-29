@@ -1,0 +1,302 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 160%;
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+.conteneur {
+    width: 90%;
+    max-width: 1060px;
+    margin: auto;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h2, h3 {
+    color: #132b46;
+}
+
+a {
+    color: #006abd;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+header {
+    background-color: #132b46;
+}
+
+.navbar {
+    padding: 14px 0;
+}
+
+.navbar-brand {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: white;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.navbar .nav-link:hover {
+    color: #a7d8ff;
+    text-decoration: none;
+}
+
+
+#accueil {
+    background-color: #e3eef8;
+    border-bottom: 1px solid #d1e1ed;
+}
+
+.presentation {
+    padding: 48px 0;
+    overflow: hidden;
+}
+
+.photo {
+    float: right;
+    width: 257px;
+    margin-left: 38px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.photo img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.introduction {
+    color: #006abd;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 42px;
+    line-height: 115%;
+    color: #132b46;
+    margin-bottom: 12px;
+}
+
+.presentation h2 {
+    font-size: 20px;
+    line-height: 140%;
+    font-weight: normal;
+    color: #006abd;
+    margin-bottom: 18px;
+}
+
+
+.actions {
+    margin-top: 26px;
+    margin-bottom: 8px;
+}
+
+.actions .btn {
+    margin: 4px 8px 4px 0;
+    padding: 12px 17px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: #006abd;
+    border-color: #006abd;
+}
+
+.btn-outline-primary {
+    color: #006abd;
+    border-color: #006abd;
+}
+
+.btn-primary:hover, .btn-outline-primary:hover {
+    background-color: #132b46;
+    border-color: #132b46;
+    color: white;
+    text-decoration: none;
+}
+
+
+.bloc {
+    margin: 28px 0;
+    padding: 28px 32px;
+    background-color: white;
+    border: 1px solid #dce5ec;
+    border-radius: 10px;
+}
+
+.bloc h2 {
+    font-size: 25px;
+    line-height: 130%;
+    border-bottom: 2px solid #dce5ec;
+    padding-bottom: 12px;
+    margin-bottom: 22px;
+}
+
+h3 {
+    font-size: 19px;
+    line-height: 145%;
+    margin-bottom: 8px;
+}
+
+.element {
+    border-left: 3px solid #006abd;
+    padding-left: 18px;
+    margin-bottom: 24px;
+}
+
+.element p {
+    margin-bottom: 8px;
+}
+
+.periode, .categorie {
+    font-size: 14px;
+    font-weight: bold;
+    color: #006abd;
+    margin-bottom: 7px;
+}
+
+.technologies {
+    color: #006abd;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+
+.colonnes {
+    overflow: hidden;
+}
+
+.competence {
+    float: left;
+    width: 48%;
+    margin-right: 2%;
+    margin-bottom: 18px;
+    padding: 2%;
+    border: 1px solid #dce5ec;
+    border-radius: 8px;
+    background-color: #f8fafc;
+}
+
+
+.projet {
+    border: 1px solid #dce5ec;
+    border-left: 4px solid #006abd;
+    background-color: #f8fafc;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    padding: 18px;
+}
+
+.projet .btn {
+    margin-top: 5px;
+}
+
+.modal-body a {
+    word-wrap: break-word;
+}
+
+.competence {
+    min-height: 155px;
+}
+
+.competence ul {
+    margin-bottom: 0;
+}
+
+#contact p {
+    margin-bottom: 8px;
+}
+
+#contact a {
+    word-wrap: break-word;
+}
+
+
+footer {
+    background-color: #132b46;
+    padding: 22px 5%;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer p {
+    margin-bottom: 4px;
+}
+
+footer a {
+    color: #a7d8ff;
+}
+
+
+@media only screen and (max-width: 800px) {
+    .photo {
+        float: none;
+        width: 180px;
+        margin: 0 auto 25px;
+    }
+
+    .presentation {
+        text-align: center;
+        padding: 32px 0;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .bloc {
+        padding: 22px 20px;
+    }
+
+    .competence {
+        float: none;
+        width: auto;
+        min-height: 0;
+        margin-right: 0;
+        padding: 16px;
+    }
+}
+
+@media only screen and (max-width: 400px) {
+    h1 {
+        font-size: 29px;
+    }
+
+    .presentation h2 {
+        font-size: 18px;
+    }
+
+    .actions .btn {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+
+    .bloc {
+        padding: 18px 15px;
+    }
+}
